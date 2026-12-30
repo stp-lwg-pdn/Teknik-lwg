@@ -1,1 +1,1 @@
-# Tehnik-lwg
+# Teknik-lwg
